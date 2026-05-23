@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated pipeline artifacts (reproducible from inputs)
+normalized_tickets.json
+triage_predictions.json
+review_overrides.json
+final_queue.json
+queue_summary.md
+escalations.json
+llm_calls.jsonl
+pipeline_state.json
+validation_report.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
