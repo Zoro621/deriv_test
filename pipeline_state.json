@@ -1,0 +1,37 @@
+{
+  "current_stage": "RESULTS_FINALISED",
+  "history": [
+    {
+      "stage": "INIT",
+      "timestamp": "2026-05-23T08:56:15.996446+00:00"
+    },
+    {
+      "stage": "INPUTS_LOADED",
+      "timestamp": "2026-05-23T08:56:15.996446+00:00"
+    },
+    {
+      "stage": "TICKETS_NORMALIZED",
+      "timestamp": "2026-05-23T08:56:15.998158+00:00"
+    },
+    {
+      "stage": "TRIAGE_PREDICTED",
+      "timestamp": "2026-05-23T08:56:24.034861+00:00"
+    },
+    {
+      "stage": "HUMAN_REVIEW_COMPLETE",
+      "timestamp": "2026-05-23T08:57:25.298242+00:00"
+    },
+    {
+      "stage": "FINAL_QUEUE_GENERATED",
+      "timestamp": "2026-05-23T08:57:25.302009+00:00"
+    },
+    {
+      "stage": "VALIDATION_COMPLETE",
+      "timestamp": "2026-05-23T08:57:25.406187+00:00"
+    },
+    {
+      "stage": "RESULTS_FINALISED",
+      "timestamp": "2026-05-23T08:57:25.407185+00:00"
+    }
+  ]
+}

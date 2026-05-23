@@ -1,0 +1,107 @@
+[
+  {
+    "check": "artifact_exists:tickets.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "artifact_exists:triage_config.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "artifact_exists:normalized_tickets.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "artifact_exists:triage_predictions.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "artifact_exists:review_overrides.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "artifact_exists:final_queue.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "artifact_exists:queue_summary.md",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "json_valid:tickets.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "json_valid:triage_config.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "json_valid:normalized_tickets.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "json_valid:triage_predictions.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "json_valid:review_overrides.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "json_valid:final_queue.json",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "normalization_before_llm",
+    "passed": true,
+    "detail": "norm mtime=1779526576.00, llm_log mtime=1779526584.03"
+  },
+  {
+    "check": "one_prediction_per_ticket",
+    "passed": true,
+    "detail": "tickets=4, predictions=4, unique_preds=4"
+  },
+  {
+    "check": "categories_valid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "priorities_valid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "routes_match_config",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "overrides_applied_in_final",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "reply_word_limit",
+    "passed": true,
+    "detail": "max_words=80"
+  },
+  {
+    "check": "final_queue_complete",
+    "passed": true,
+    "detail": ""
+  }
+]

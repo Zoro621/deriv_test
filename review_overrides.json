@@ -1,0 +1,16 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "old_category": "billing_issue",
+    "new_category": "billing_issue",
+    "old_priority": "high",
+    "new_priority": "urgent"
+  },
+  {
+    "ticket_id": "T-1002",
+    "old_category": "account_access",
+    "new_category": "account_access",
+    "old_priority": "urgent",
+    "new_priority": "high"
+  }
+]

@@ -4,15 +4,15 @@
 !.env.example
 
 # Generated pipeline artifacts (reproducible from inputs)
-normalized_tickets.json
-triage_predictions.json
-review_overrides.json
-final_queue.json
-queue_summary.md
-escalations.json
-llm_calls.jsonl
-pipeline_state.json
-validation_report.json
+# normalized_tickets.json
+# triage_predictions.json
+# review_overrides.json
+# final_queue.json
+# queue_summary.md
+# escalations.json
+# llm_calls.jsonl
+# pipeline_state.json
+# validation_report.json
 
 # Python
 __pycache__/

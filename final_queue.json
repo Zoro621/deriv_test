@@ -1,0 +1,34 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "final_category": "billing_issue",
+    "final_priority": "urgent",
+    "final_route_to": "payments_queue",
+    "suggested_reply": "Thank you for reaching out. We understand your concern about the double charge. Please allow us some time to investigate this issue and we will get back to you shortly.",
+    "was_overridden": true
+  },
+  {
+    "ticket_id": "T-1002",
+    "final_category": "account_access",
+    "final_priority": "high",
+    "final_route_to": "trust_and_access_queue",
+    "suggested_reply": "We apologize for the inconvenience. Please try clearing your app cache or reinstalling the app. If the issue persists, we can assist you further.",
+    "was_overridden": true
+  },
+  {
+    "ticket_id": "T-1003",
+    "final_category": "product_how_to",
+    "final_priority": "normal",
+    "final_route_to": "general_support_queue",
+    "suggested_reply": "To export your transaction history, please navigate to the 'Reports' section in your account settings. You can download it as a CSV file from there.",
+    "was_overridden": false
+  },
+  {
+    "ticket_id": "T-1004",
+    "final_category": "bug_report",
+    "final_priority": "high",
+    "final_route_to": "technical_queue",
+    "suggested_reply": "Thank you for reporting this issue. We recommend reinstalling the app. If the problem continues, please provide us with your device details for further investigation.",
+    "was_overridden": false
+  }
+]
